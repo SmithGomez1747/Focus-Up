@@ -1,0 +1,10 @@
+Orden,ID,Severidad,Frecuencia,Factor,Puntaje,Justificación
+1,H03,3,NE,,,Impide registro real
+2,H01,2,Alta,3,6,2 de 3 buscaron
+3,H02,2,Media,2,4,1 de 3 tuvo dificultad
+4,H08,2,NE,,,Control del avance
+5,H04,2,NE,,,Organización de pasos
+6,H09,2,NE,,,Adaptación de enfoque
+7,H07,2,NE,,,Personalización recordatorio
+8,H05,2,NE,,,Existen rutas de regreso
+9,H06,2,NE,,,Sin confusión registrada
