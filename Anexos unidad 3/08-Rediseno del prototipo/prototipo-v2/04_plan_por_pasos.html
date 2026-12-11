@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Focus Up · Plan por pasos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="top"><b>Focus Up</b> · Prototipo revisado · Unidad 3<br>Haz clic en los botones para recorrer
+        las pantallas.</div>
+    <main class="phone">
+        <section aria-label="Plan por pasos" class="screen" id="pasos">
+            <div class="status">9:41</div>
+            <div class="head"><a aria-label="Volver al detalle" class="back" href="03_detalle_actividad.html">←</a>
+                <h2>Plan por pasos</h2>
+            </div>
+            <p class="muted" style="font-size:13px" data-title>Informe de IHC</p>
+            <div class="prog"><i style="width:0"></i></div>
+            <p class="muted">0 de 3 pasos completados</p>
+            <p class="muted">Marca una casilla al terminar un paso. Puedes cambiar su nombre, orden o agregar otro.</p>
+            <div id="lista-pasos"></div>
+            <p id="estado-pasos" role="status" class="muted"></p>
+            <div class="actions"><a class="btn" id="iniciar" href="05_modo_enfoque.html">Empezar siguiente
+                    paso</a><button class="btn sec" id="agregar">Agregar paso</button></div>
+        </section>
+    </main>
+    <nav class="map" aria-label="Índice de pantallas">Ir directo a: <a href="01_hoy.html">01 Hoy</a> <a
+            href="02_nueva_actividad.html">02 Nueva actividad</a> <a href="03_detalle_actividad.html">03 Detalle</a> <a
+            href="04_plan_por_pasos.html">04 Plan por pasos</a> <a href="05_modo_enfoque.html">05 Modo enfoque</a> <a
+            href="06_progreso_confirmado.html">06 Progreso</a></nav>
+    <script src="app.js"></script>
+</body>
+
+</html>

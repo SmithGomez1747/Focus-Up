@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Focus Up · Modo enfoque</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <div class="top"><b>Focus Up</b> · Prototipo revisado · Unidad 3<br>Haz clic en los botones para recorrer
+        las pantallas.</div>
+    <main class="phone">
+        <section aria-label="Modo enfoque" class="screen" id="enfoque">
+            <div class="status">9:41</div>
+            <div class="head"><a aria-label="Volver al plan" class="back" href="04_plan_por_pasos.html">←</a>
+                <h2>Modo enfoque</h2>
+            </div>
+            <p><span class="chip on" id="estado">En curso</span></p>
+            <p class="lbl" id="numero" style="margin-top:10px">Paso 1</p>
+            <h2 id="nombre-paso" style="margin:2px 0 10px;font-size:22px">Revisar la pauta</h2>
+            <div class="lbl">Tiempo del bloque</div>
+            <fieldset class="chips">
+                <legend class="lbl">Selecciona la duración</legend><label><input type="radio" name="min" value="15">15
+                    min</label><label><input type="radio" name="min" value="25" checked>25 min</label>
+            </fieldset>
+            <div aria-label="Tiempo restante" class="ring"><span id="reloj">25:00</span></div>
+            <p class="center muted" style="font-size:13px">Trabaja en un paso a la vez.<br />Puedes pausar cuando lo
+                necesites.</p>
+            <div class="actions"><a class="btn green" id="terminar" href="06_progreso_confirmado.html">Lo
+                    terminé</a><button class="btn sec" id="pausar">Pausar</button></div>
+        </section>
+    </main>
+    <nav class="map" aria-label="Índice de pantallas">Ir directo a: <a href="01_hoy.html">01 Hoy</a> <a
+            href="02_nueva_actividad.html">02 Nueva actividad</a> <a href="03_detalle_actividad.html">03 Detalle</a> <a
+            href="04_plan_por_pasos.html">04 Plan por pasos</a> <a href="05_modo_enfoque.html">05 Modo enfoque</a> <a
+            href="06_progreso_confirmado.html">06 Progreso</a></nav>
+    <script src="app.js"></script>
+</body>
+
+</html>
