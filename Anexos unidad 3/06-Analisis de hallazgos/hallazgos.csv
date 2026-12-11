@@ -1,0 +1,10 @@
+ID,Problema,Fuentes,Afectados,Expuestos,Frecuencia,Severidad
+H01,Localizar Nueva actividad,U01 U03 HE05 parcial,2,3,66.7%,2
+H02,Dividir actividad,U02,1,3,33.3%,2
+H03,Formulario estático,A04 HE03,,,NE,3
+H04,Reordenamiento ausente,HE01,,,NE,2
+H05,Navegación inconsistente,HE02,,,NE,2
+H06,Nombre del primer paso diferente,HE04,,,NE,2
+H07,Recordatorio no funcional,A01,,,NE,2
+H08,Casillas no funcionales,A02,,,NE,2
+H09,Duración no funcional,A03,,,NE,2
