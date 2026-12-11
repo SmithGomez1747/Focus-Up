@@ -12,4 +12,8 @@ Tab, Shift+Tab, Enter. Se observó foco visible y orden lógico en controles eva
 - A02: tres casillas de pasos.
 - A03: opciones 15/25 min.
 - A04: tres campos de Nueva actividad.
-Capturas 01–12 en la carpeta capturas. No implica certificación integral de accesibilidad.
+- A04: tres campos de Nueva actividad.
+
+Las evidencias se encuentran en las carpetas Contraste de color y Navegación mediante teclado.
+
+Esta evaluación no implica una certificación integral de accesibilidad.
